@@ -4,6 +4,8 @@ GSTE 將事先分軌的 MusicXML 樂譜轉換成吉他譜，提供單旋律、�
 
 目前為實驗測試版，轉換結果與指板建議需人工確認。
 
+網站連結: https://gste-create.github.io/GSTE-web/
+
 ## 目前功能
 
 | 功能 | 說明 |
